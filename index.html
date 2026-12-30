@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alicia Knauer — Computational Mechanics, numerical simulation, spatial AI and robotics. Research and engineering portfolio.">
+<meta name="theme-color" content="#f7f8f6">
+<title>Alicia Knauer | Computational Mechanics &amp; Research</title>
+<style>
+:root{color-scheme:light;--bg:#f7f8f6;--surface:#fff;--ink:#202a32;--muted:#59656c;--accent:#1c6c68;--rule:#dbe1dd;--soft:#eaf2ef;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--max),calc(100% - 72px));margin:auto}
+header{border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:74px}
+.wordmark{font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:-.035em}
+nav{display:flex;gap:28px;flex-wrap:wrap;align-items:center;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+main{display:block}
+section{scroll-margin-top:25px}
+.hero{padding:76px 0 67px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(230px,.75fr);gap:72px;border-bottom:1px solid var(--rule)}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.02;font-size:clamp(52px,7.3vw,91px);letter-spacing:-.064em;margin:0 0 24px}
+.hero .lead{font-size:clamp(20px,2.2vw,26px);line-height:1.35;color:var(--accent);font-weight:500;letter-spacing:-.025em;margin:0 0 18px}
+.hero .bio{font-size:17px;max-width:690px;margin:0}
+.hero aside{align-self:end;border-left:1px solid var(--rule);padding:0 0 0 25px}
+.side-label{font-size:12px;text-transform:uppercase;letter-spacing:.10em;color:var(--muted);font-weight:650;margin:0 0 6px}
+.affiliation{margin:0 0 20px;font-weight:600;line-height:1.4}
+.affiliation span{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:3px}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.section{padding:52px 0;border-bottom:1px solid var(--rule)}
+h2{font:400 36px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:0 0 22px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:24px}
+.section-head h2{margin:0}
+.section-head p{margin:0;color:var(--muted);font-size:14px}
+.filters[hidden]{display:none}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{font:inherit;font-size:13px;line-height:1.5;background:transparent;border:1px solid var(--rule);color:var(--muted);padding:6px 13px;border-radius:99px;cursor:pointer}
+.filters button:hover{border-color:var(--accent);color:var(--accent)}
+.filters button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.project{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);border-radius:7px;padding:24px;min-width:0;position:relative}
+.project[hidden]{display:none}
+.project.primary{border-top:3px solid var(--accent)}
+.project .meta{font-size:12px;color:var(--muted);margin:0 0 8px;line-height:1.55}
+.project .meta strong{color:var(--accent);font-weight:650}
+.project h3{font-size:20px;line-height:1.28;letter-spacing:-.035em;margin:0 0 10px;font-weight:650}
+.project .copy{margin:0 0 16px;font-size:14.5px;line-height:1.6}
+.project .tags{margin-top:auto;padding-top:5px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11px;line-height:1.3;color:#375652;background:var(--soft);padding:5px 8px;border-radius:3px}
+.project .project-link{font-size:13px;font-weight:600;margin-top:14px}
+.footnote{font-size:13px;color:var(--muted);margin:18px 0 0}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:minmax(138px, .32fr) minmax(0,1fr);gap:26px;border-top:1px solid var(--rule);padding:21px 0}
+.timeline li:first-child{border-top:0;padding-top:0}
+.timeline time,.timeline .date{font-size:14px;color:var(--muted)}
+.timeline h3{margin:0 0 2px;font-size:18px;line-height:1.4;letter-spacing:-.02em}
+.timeline p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px}
+.skills h3{font-size:14px;letter-spacing:-.01em;margin:0 0 5px}
+.skills p{font-size:14px;color:var(--muted);margin:0}
+.publication{border-left:3px solid var(--accent);padding-left:20px;max-width:830px}
+.publication p{margin:0 0 7px}
+.publication .citation{font-size:15px;font-weight:500}
+.publication .role{color:var(--muted);font-size:14px}
+footer{padding:29px 0 40px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:780px){.wrap{width:calc(100% - 36px)}header .wrap{align-items:flex-start;flex-direction:column;gap:12px;padding:15px 0}nav{gap:17px}.hero{padding:45px 0;grid-template-columns:1fr;gap:25px}.hero aside{padding-left:16px;display:block}.hero h1{font-size:clamp(48px,10vw,76px)}.project-grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.section{padding:40px 0}.section-head{align-items:flex-start}.timeline li{grid-template-columns:1fr;gap:5px}}
+@media(max-width:430px){.skills{grid-template-columns:1fr}.project{padding:20px}.hero h1{font-size:51px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,footer,.filters{display:none}.wrap{width:100%}.hero{padding:0 0 25px;gap:30px}.hero h1{font-size:55px}.section{padding:25px 0}.project{break-inside:avoid}.project-grid{gap:10px}.project[hidden]{display:flex}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#about" class="wordmark">Alicia Knauer</a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#research">Research outputs</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero" id="about">
+  <div>
+    <h1>Alicia Knauer</h1>
+    <p class="lead">Computational mechanics, spatial AI &amp; robotics.</p>
+    <p class="bio">I am a master's student in Computational Mechanics at the Technical University of Munich and a visiting research student at the University of Cambridge. My work lies at the intersection of applied mathematics, numerical simulation, machine learning and engineering, with a particular interest in connecting data-driven methods with physics-based models.</p>
+  </div>
+  <aside aria-label="Current affiliations and contact">
+    <p class="side-label">Education</p>
+    <p class="affiliation">Technical University of Munich<span>M.Sc. Computational Mechanics</span></p>
+    <p class="side-label">Current research</p>
+    <p class="affiliation">University of Cambridge<span>Construction Information Technology Lab</span></p>
+    <div class="links"><a href="https://github.com/aliciaknauer">GitHub ↗</a><a href="mailto:alicia.knauer@tum.de">Email ↗</a></div>
+  </aside>
+</section>
+<section class="section" id="projects">
+  <div class="section-head"><h2>Projects &amp; research</h2><p id="project-count" aria-live="polite">All projects</p></div>
+  <div class="filters" aria-label="Filter projects" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="mechanics" aria-pressed="false">Computational mechanics</button>
+    <button type="button" data-filter="ai" aria-pressed="false">AI &amp; 3D vision</button>
+    <button type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+    <button type="button" data-filter="software" aria-pressed="false">Software &amp; engineering</button>
+  </div>
+  <div class="project-grid">
+    <article class="project primary" data-category="ai mechanics">
+      <p class="meta"><strong>Current master's research</strong> · University of Cambridge / TUM</p>
+      <h3>Engineering-aware multimodal spatial AI</h3>
+      <p class="copy">Developing a framework to combine 3D point-cloud perception, natural language and graph-based learning for the interpretation of structural systems. The objective is to reason about geometric, topological and engineering relationships between bridge components.</p>
+      <div class="tags"><span class="tag">PointNet++</span><span class="tag">PyTorch</span><span class="tag">Graph learning</span><span class="tag">Multimodal AI</span></div>
+    </article>
+    <article class="project primary" data-category="mechanics ai software">
+      <p class="meta"><strong>Ongoing research prototype</strong> · Cambridge / TUM</p>
+      <h3>From scan to structural simulation</h3>
+      <p class="copy">Exploring an integrated scan-to-BIM-to-FEM workflow for bridges, from segmented geometric data to structural components, mesh preparation and identification of component interfaces. The work investigates how engineering-aware digital representations can support downstream numerical analysis.</p>
+      <div class="tags"><span class="tag">Point clouds</span><span class="tag">BIM</span><span class="tag">FEM</span><span class="tag">Abaqus</span></div>
+    </article>
+    <article class="project" data-category="mechanics software">
+      <p class="meta">Study project · Technical University of Munich</p>
+      <h3>Nonlinear isogeometric beam analysis</h3>
+      <p class="copy">Implementation and validation of numerical examples for geometrically nonlinear spatial Bernoulli beam formulations in Kratos Multiphysics, investigating NURBS-based discretisations through comparison with reference benchmarks.</p>
+      <div class="tags"><span class="tag">IGA</span><span class="tag">NURBS</span><span class="tag">Structural mechanics</span><span class="tag">Kratos</span></div>
+      <a class="project-link" href="https://github.com/aliciaknauer/Kratos">Kratos fork ↗</a>
+    </article>
+    <article class="project" data-category="robotics software">
+      <p class="meta">Research internship · University College London · 2025</p>
+      <h3>Robotic probing and motion planning</h3>
+      <p class="copy">Developed a ROS 2 and MoveIt 2 simulation environment for a Franka Emika Panda robot with a probe end-effector, including a customised MoveIt configuration and a C++ trajectory-planning node for physics-based simulation in Gazebo Harmonic.</p>
+      <div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">MoveIt 2</span><span class="tag">Gazebo Harmonic</span><span class="tag">C++</span></div>
+      <a class="project-link" href="https://github.com/aliciaknauer/moveit2_panda_probe">Public source code ↗</a>
+    </article>
+    <article class="project" data-category="robotics mechanics software">
+      <p class="meta">First master's thesis · Technical University of Munich · 2024–2025</p>
+      <h3>Robotic fabrication in timber construction</h3>
+      <p class="copy">Developed a computational framework for robotic fabrication and automation in timber construction using COMPAS FAB, connecting digital design and robot-oriented fabrication workflows.</p>
+      <div class="tags"><span class="tag">COMPAS FAB</span><span class="tag">Computational design</span><span class="tag">Robotics</span></div>
+    </article>
+    <article class="project" data-category="mechanics">
+      <p class="meta">Bachelor's thesis · Technical University of Munich · 2021–2022</p>
+      <h3>Model order reduction in structural mechanics</h3>
+      <p class="copy">Investigated model order reduction techniques and their application to structural mechanics, with an emphasis on reducing the computational complexity of numerical models.</p>
+      <div class="tags"><span class="tag">Reduced-order modelling</span><span class="tag">Numerical methods</span><span class="tag">Structural mechanics</span></div>
+    </article>
+    <article class="project" data-category="ai robotics software">
+      <p class="meta">Industry project · BWI GmbH · 2025–2026</p>
+      <h3>Image-to-simulation pipeline</h3>
+      <p class="copy">Developed automated workflows for transforming image data into realistic virtual environments for robotic simulation, combining photogrammetry, 3D reconstruction, Gaussian splatting and NVIDIA Isaac Sim.</p>
+      <div class="tags"><span class="tag">Gaussian splatting</span><span class="tag">Photogrammetry</span><span class="tag">COLMAP</span><span class="tag">Isaac Sim</span></div>
+    </article>
+    <article class="project" data-category="ai software">
+      <p class="meta">Industry project · BWI GmbH · 2025–2026</p>
+      <h3>LLM-based software solutions</h3>
+      <p class="copy">Supported the development and deployment of language-model-based software solutions in experimental software engineering environments.</p>
+      <div class="tags"><span class="tag">LLMs</span><span class="tag">Software integration</span><span class="tag">DevSecOps</span></div>
+    </article>
+    <article class="project" data-category="ai software mechanics">
+      <p class="meta">Industry project · Dlubal Software · 2022–2024</p>
+      <h3>AI-assisted structural model generation</h3>
+      <p class="copy">Developed and evaluated approaches for automated structural model creation in RSTAB and RFEM using language models. Work included dataset generation, neural network implementation, evaluation of function-calling frameworks and Python API scripting.</p>
+      <div class="tags"><span class="tag">LLMs</span><span class="tag">RFEM / RSTAB</span><span class="tag">Python</span><span class="tag">Structural modelling</span></div>
+    </article>
+    <article class="project" data-category="software ai">
+      <p class="meta">Industry project · Infineon Technologies · 2024–2025</p>
+      <h3>Test engineering software and automation</h3>
+      <p class="copy">Worked on backend software engineering for the Test Engineering Framework: repository architecture, standardised version-control processes, AI-assisted documentation and tools for repository integration, file processing and script discovery.</p>
+      <div class="tags"><span class="tag">GitLab</span><span class="tag">REST APIs</span><span class="tag">OutSystems</span><span class="tag">Backend engineering</span></div>
+    </article>
+    <article class="project" data-category="ai software">
+      <p class="meta">Research assistant · Technical University of Munich · 2021–2022</p>
+      <h3>Automated railway modelling from point clouds</h3>
+      <p class="copy">Automated rail-track modelling from three-dimensional point clouds and prepared railway-model datasets for neural-network priming. The work supported a research publication on railway detection.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Point clouds</span><span class="tag">Data preparation</span><span class="tag">3D modelling</span></div>
+      <a class="project-link" href="https://doi.org/10.3390/rs14215482">Related publication ↗</a>
+    </article>
+    <article class="project" data-category="mechanics software">
+      <p class="meta">Student team · WARR · 2022–2023</p>
+      <h3>Launch tower for Project Cryosphere</h3>
+      <p class="copy">Contributed to developing the launch tower for a six-metre hybrid research rocket as part of the Scientific Workgroup for Rocketry and Spaceflight (WARR).</p>
+      <div class="tags"><span class="tag">Engineering design</span><span class="tag">Structural systems</span><span class="tag">Team project</span></div>
+    </article>
+    <article class="project" data-category="ai software">
+      <p class="meta">Research support · Data annotation</p>
+      <h3>Building-component circularity and reuse assessment</h3>
+      <p class="copy">Contributed structured annotations for component reuse and circularity assessment, including component attributes, condition and connection types, to support the organisation of engineering information.</p>
+      <div class="tags"><span class="tag">Data annotation</span><span class="tag">Circularity</span><span class="tag">Building information</span></div>
+    </article>
+    <article class="project" data-category="software">
+      <p class="meta">Industry experience · Schwesinger Frach Architekten · 2017–2021</p>
+      <h3>Architectural CAD and physical modelling</h3>
+      <p class="copy">Worked on architectural two- and three-dimensional modelling using Allplan, alongside physical model-making.</p>
+      <div class="tags"><span class="tag">Allplan</span><span class="tag">CAD</span><span class="tag">Model-making</span></div>
+    </article>
+  </div>
+  <p class="footnote">Projects are described at a high level; ongoing research and internal industry work are not accompanied by private source code or datasets.</p>
+</section>
+<section id="education" class="section">
+  <h2>Education</h2>
+  <ul class="timeline">
+    <li><span class="date">2024 – present</span><div><h3>M.Sc. Computational Mechanics</h3><p>Technical University of Munich · Applied mathematics, mechanics and scientific computing</p></div></li>
+    <li><span class="date">2022 – 2025</span><div><h3>M.Sc. Civil Engineering</h3><p>Technical University of Munich · Structural mechanics and computational engineering</p></div></li>
+    <li><span class="date">2017 – 2022</span><div><h3>B.Sc. Civil Engineering</h3><p>Technical University of Munich</p></div></li>
+  </ul>
+</section>
+<section id="skills" class="section">
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <div><h3>Scientific programming</h3><p>Python, C++, MATLAB, C#, Bash</p></div>
+    <div><h3>Numerical simulation</h3><p>FEM, IGA, Kratos Multiphysics, Abaqus, RFEM, RSTAB</p></div>
+    <div><h3>Mathematical foundations</h3><p>Functional analysis, computational linear algebra, iterative solvers, preconditioning, model order reduction</p></div>
+    <div><h3>Machine learning &amp; spatial AI</h3><p>PyTorch, PointNet++, BERT, LLMs, graph-based and multimodal learning</p></div>
+    <div><h3>Robotics &amp; 3D vision</h3><p>ROS 2, MoveIt 2, Gazebo, Isaac Sim, COMPAS FAB, COLMAP, Open3D, CloudCompare</p></div>
+    <div><h3>Software engineering</h3><p>Git, GitHub, GitLab, Docker, Linux, REST APIs, OutSystems, LaTeX</p></div>
+  </div>
+</section>
+<section id="research" class="section">
+  <h2>Research outputs</h2>
+  <div class="publication">
+    <p class="citation">F. Eickeler and A. Borrmann. “Enhancing Railway Detection by Priming Neural Networks with Project Exaptations.” <em>Remote Sensing</em>, 14(21), 5482, 2022.</p>
+    <p class="role">Research contribution: automated railway modelling and dataset preparation as a student assistant; not a listed author.</p>
+    <a href="https://doi.org/10.3390/rs14215482">Read the publication ↗</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Alicia Knauer</span><span><a href="https://github.com/aliciaknauer">GitHub</a> · <a href="mailto:alicia.knauer@tum.de">Contact</a></span></div></footer>
+<script>
+(() => {
+  const filters = document.querySelector('.filters');
+  const buttons = [...filters.querySelectorAll('button')];
+  const cards = [...document.querySelectorAll('.project')];
+  const count = document.getElementById('project-count');
+  filters.hidden = false;
+  count.textContent = cards.length + ' projects';
+  function update(button) {
+    const filter = button.dataset.filter;
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+    let shown = 0;
+    cards.forEach(card => {
+      const visible = filter === 'all' || card.dataset.category.split(' ').includes(filter);
+      card.hidden = !visible;
+      if (visible) shown++;
+    });
+    count.textContent = filter === 'all' ? shown + ' projects' : shown + ' of ' + cards.length + ' projects';
+  }
+  buttons.forEach(button => button.addEventListener('click', () => update(button)));
+})();
+</script>
+</body>
+</html>
