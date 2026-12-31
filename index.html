@@ -52,6 +52,16 @@ h2{font:400 36px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.04em;marg
 .institution-logo{flex:0 0 auto;margin:0;max-width:100px}
 .institution-logo[hidden]{display:none}
 .institution-logo img{display:block;width:auto;height:auto;max-width:100px;max-height:30px;object-fit:contain}
+.institution-logo:has(img[data-src="images/cambridge-logo.png"]) {
+    max-width: 160px;
+}
+.institution-logo img[data-src="images/cambridge-logo.png"] {
+    width: 160px;
+    height: 48px;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+}
 .project h3{font-size:20px;line-height:1.28;letter-spacing:-.035em;margin:0 0 10px;font-weight:650}
 .project .copy{margin:0 0 16px;font-size:14.5px;line-height:1.6}
 .project-media{margin:0 0 17px;background:#f2f5f3;border:1px solid var(--rule);border-radius:5px;overflow:hidden}
@@ -153,7 +163,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
       <h3>Robotic probing and motion planning</h3>
       <p class="copy">Developed a ROS 2 and MoveIt 2 simulation environment for a Franka Emika Panda robot with a probe end-effector, including a customised MoveIt configuration and a C++ trajectory-planning node for physics-based simulation in Gazebo Harmonic.</p>
       <!-- Optional image: upload images/robotic-probing.png to show this slot. -->
-      <figure class="project-media" hidden><img data-src="images/robotic-probing.png" alt="Franka Emika Panda robot with probe end-effector in simulation" decoding="async"></figure>
+      <figure class="project-media" hidden><img data-src="images/robotic-probing.gif" alt="Franka Emika Panda robot with probe end-effector in simulation" decoding="async"></figure>
       <div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">MoveIt 2</span><span class="tag">Gazebo Harmonic</span><span class="tag">C++</span></div>
       <a class="project-link" href="https://github.com/aliciaknauer/moveit2_panda_probe">Public source code ↗</a>
     </article>
