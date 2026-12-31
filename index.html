@@ -53,16 +53,24 @@ h2{font:400 36px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.04em;marg
 .institution-logo[hidden]{display:none}
 .institution-logo img{display:block;width:auto;height:auto;max-width:100px;max-height:30px;object-fit:contain}
 .institution-logo:has(img[data-src="images/cambridge-logo.png"]) {
-    max-width: 160px;
+    position: relative;
+    width: 145px;
+    max-width: 145px;
+    height: 36px;
+    overflow: hidden;
 }
+
 .institution-logo img[data-src="images/cambridge-logo.png"] {
-    width: 160px;
-    height: 48px;
-    max-width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 145px;
+    height: 145px;
+    max-width: none;
     max-height: none;
     object-fit: contain;
-}
-.project h3{font-size:20px;line-height:1.28;letter-spacing:-.035em;margin:0 0 10px;font-weight:650}
+}.project h3{font-size:20px;line-height:1.28;letter-spacing:-.035em;margin:0 0 10px;font-weight:650}
 .project .copy{margin:0 0 16px;font-size:14.5px;line-height:1.6}
 .project-media{margin:0 0 17px;background:#f2f5f3;border:1px solid var(--rule);border-radius:5px;overflow:hidden}
 .project-media[hidden]{display:none}
@@ -134,8 +142,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     </article>
     <article class="project primary" data-category="mechanics ai software">
       <div class="project-header">
-        <p class="meta"><strong>Ongoing research prototype</strong> · Cambridge / TUM</p>
-        <figure class="institution-logo" hidden><img data-src="images/cambridge-logo.png" alt="" decoding="async"></figure>
+        <p class="meta"><strong>Ongoing research prototype</strong> · TUM</p>
+        <figure class="institution-logo" hidden><img data-src="images/tum-logo.png" alt="" decoding="async"></figure>
       </div>
       <h3>From scan to structural simulation</h3>
       <p class="copy">Exploring an integrated scan-to-BIM-to-FEM workflow for bridges, from segmented geometric data to structural components, mesh preparation and identification of component interfaces. The work investigates how engineering-aware digital representations can support downstream numerical analysis.</p>
